@@ -357,7 +357,7 @@ nav li:hover .nav-btn-effect::before{
 
 .hero{
     min-height:100vh;
-    padding-top: 80px;
+    padding-top: 160px;
     background-image: linear-gradient(to right, rgba(77, 23, 154, 0.8), rgba(89, 22, 139, 0.8)), url(../images/hero-bg-img.png);
     background-position: center ;
     background-size: cover;
@@ -481,13 +481,8 @@ nav li:hover .nav-btn-effect::before{
     width: 64px;
     height: 2px;
     top: 50%;
-    left: -45%;
+    left: -55%;
     background: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(142, 81, 255) 50%, rgb(127, 34, 254) 100%);
-    transform: translateY(-50%);
-    -webkit-transform: translateY(-50%);
-    -moz-transform: translateY(-50%);
-    -ms-transform: translateY(-50%);
-    -o-transform: translateY(-50%);
 }
 
 .title span::after{
@@ -496,13 +491,8 @@ nav li:hover .nav-btn-effect::before{
     width: 64px;
     height: 2px;
     top: 50%;
-    right: -45%;
+    right: -55%;
     background: linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgb(173, 70, 255) 50%, rgb(127, 34, 254) 100%);
-    transform: translateY(-50%);
-    -webkit-transform: translateY(-50%);
-    -moz-transform: translateY(-50%);
-    -ms-transform: translateY(-50%);
-    -o-transform: translateY(-50%);
 }
 
 .title h2{
@@ -576,18 +566,16 @@ nav li:hover .nav-btn-effect::before{
 }
 
 .prop-price {
-    font-size: 24px;
+    font-size: 30px;
 }
 
 .prop-sqft-price,
-.prop-old-price,
-.prop-specs,
-.prop-address {
+.prop-old-price{
     font-size: 14px;
 }
 
 .prop-title {
-    color: var(--fourth-color);
+    color: var(--fourth-color);    
 }
 
 .agent-avatar {
@@ -598,7 +586,7 @@ nav li:hover .nav-btn-effect::before{
 
 .agent-name {
     font-size: 14px;
-    color: var(--fourth-color);
+    color: var(--third-color);
 }
 
 .schedule-tour-btn {
@@ -636,6 +624,416 @@ nav li:hover .nav-btn-effect::before{
 
 /* End Featured Properties Section */
 
+
+/* Start Services Section */
+
+.services{
+    padding: 80px 0;
+}
+
+.services-tabs-row {
+    border-bottom: 2px solid rgb(226, 232, 240);
+    display: flex;
+}
+
+.services-tab-btn {
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    -webkit-transition: all 0.2s ease;
+    -moz-transition: all 0.2s ease;
+    -ms-transition: all 0.2s ease;
+    -o-transition: all 0.2s ease;
+}
+
+.services-tab-btn:hover {
+    color: var(--main-color);
+    border-bottom-color: rgb(196, 180, 255);
+}
+
+.services-tab-btn.active {
+    color: var(--main-color);
+    border-bottom-color: var(--main-color);
+    background-color: rgb(245, 243, 255);
+}
+
+.service-panel-title {
+    font-size: 30px;
+}
+
+.service-panel-title ~ p{
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+.service-icon-box {
+    width: 40px;
+    height: 48px;
+    font-size: 20px;
+}
+
+.service-icon-buying {
+    background-color: rgb(237, 233, 254);
+    color: var(--main-color);
+}
+
+.service-icon-selling {
+    background-color: rgb(220, 252, 231);
+    color: rgb(0, 166, 62);
+}
+
+.service-icon-renting {
+    background-color: rgb(237, 233, 254);
+    color: var(--main-color);
+}
+
+.service-icon-investing {
+    background-color: rgb(254, 243, 199);
+    color: rgb(208, 135, 0);
+}
+
+.service-icon-commercial {
+    background-color: rgb(224, 231, 255);
+    color: rgb(79, 57, 246);
+}
+
+.service-cta-btn {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+
+.service-cta-buying:hover {
+    background-color: rgb(112, 8, 231);
+}
+
+.service-cta-selling {
+    background-color: rgb(0, 166, 62);
+}
+
+.service-cta-selling:hover {
+    background-color: rgb(0, 130, 54);
+}
+
+.service-cta-renting {
+    background-color: rgb(152, 16, 250);
+}
+
+.service-cta-renting:hover {
+    background-color: rgb(130, 0, 219);
+}
+
+.service-cta-investing {
+    background-color: rgb(208, 135, 0);
+}
+
+.service-cta-investing:hover {
+    background-color: rgb(166, 95, 0);
+}
+
+.service-cta-commercial {
+    background-color: rgb(79, 57, 246);
+}
+
+.service-cta-commercial:hover {
+    background-color: rgb(67, 45, 215);
+}
+
+.service-img-wrapper {
+    display: inline-block;
+    width: 100%;
+}
+
+.service-img {
+    height: 400px;
+}
+
+.buying-tab .service-stat-card{
+    bottom: -24px;
+    left: -24px;
+    padding: 16px 24px;
+    min-width: 160px;
+}
+
+.selling-tab .service-stat-card{
+    bottom: -24px;
+    right: -24px;
+    padding: 16px 24px;
+    min-width: 160px;
+} 
+
+.renting-tab .service-stat-card{
+    bottom: -24px;
+    left: -24px;
+    padding: 16px 24px;
+    min-width: 160px;
+}
+
+.investing-tab .service-stat-card{
+    bottom: -24px;
+    right: -24px;
+    padding: 16px 24px;
+    min-width: 160px;
+}
+
+.commercial-tab .service-stat-card{
+    bottom: -24px;
+    left: -24px;
+    padding: 16px 24px;
+    min-width: 160px;
+}
+
+.service-stat-value {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.service-stat-label {
+    font-size: 14px;
+}
+
+.service-stat-selling {
+    color: rgb(0, 166, 62);
+}
+
+.service-stat-renting {
+    color: var(--main-color);
+}
+
+.service-stat-investing {
+    color: rgb(208, 135, 0);
+}
+
+.service-stat-commercial {
+    color: rgb(79, 57, 246);
+}
+
+/* End Services Section  */
+
+/* Start Testimonials Section */
+
+.testimonials-section{
+    background-image: linear-gradient(to right, rgb(77, 23, 154) 0%, rgb(89, 22, 139) 100%);
+    padding: 80px 0;
+}
+
+.testimonials-title{
+    margin-bottom: 64px;
+}
+
+.testimonials-title span{
+    width: fit-content;
+    padding: 8px 20px;
+    font-size: 12px;
+    border: 2px solid rgb(221, 214, 255);
+    background-image: linear-gradient(to right, rgb(245, 243, 255) 0%, rgb(250, 245, 255) 100%);
+}
+
+.testimonials-title span::before{
+    content: " ";
+    position: absolute;
+    width: 64px;
+    height: 1px;
+    top: 50%;
+    left: -55%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(255, 185, 0) 50%, rgb(254, 154, 0) 100%);
+}
+
+.testimonials-title span::after{
+    content: " ";
+    position: absolute;
+    width: 64px;
+    height: 1px;
+    top: 50%;
+    right: -55%;
+    background: linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgb(237, 107, 255) 50%, rgb(254, 154, 0) 100%);
+}
+
+.testimonials-title h2{
+    width: fit-content;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+    color: white;
+}
+
+.testimonials-title p{
+    color: rgb(221, 214, 255);
+}
+
+.testimonials-section .carousel-item {
+    transition: transform 0.5s ease;
+    -webkit-transition: transform 0.5s ease;
+    -moz-transition: transform 0.5s ease;
+    -ms-transition: transform 0.5s ease;
+    -o-transition: transform 0.5s ease;
+    opacity: 1;
+}
+ 
+.testimonials-section .carousel-item.active {
+    opacity: 1;
+}
+ 
+.testimonial-card {
+    padding: 32px;
+    max-width: 832px;
+}
+ 
+.testimonial-stars i {
+    color: rgb(234, 179, 8);
+}
+ 
+.testimonial-text {
+    line-height: 33px;
+    color: rgb(54, 65, 83);
+}
+ 
+.testimonial-avatar {
+    width: 64px;
+    aspect-ratio: 1;
+}
+ 
+.testimonial-name {
+    font-size: 18px;
+    line-height: 19px;
+}
+ 
+.testimonial-purchase {
+    font-size: 14px;
+}
+ 
+.testimonial-nav-btn {
+    width: 44px;
+    height: 44px;
+    background-color: rgba(255, 255, 255, 0.2);
+    top: 50%;
+    cursor: pointer;
+    z-index: 5;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+ 
+.testimonial-nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+ 
+.testimonial-prev-btn {
+    left: 8%;
+}
+ 
+.testimonial-next-btn {
+    right: 8%;
+}
+ 
+.testimonial-dot {
+    width: 12px;
+    height: 12px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+ 
+.testimonial-dot.active {
+    background-color: white;
+}
+
+/* End Testimonials Section */
+
+/* Start FAQ Section */
+
+.faq-section{
+    padding: 80px 0;
+}
+
+.faq-title{
+    margin-bottom: 64px;
+}
+
+.faq-title span{
+    width: fit-content;
+    padding: 8px 20px;
+    font-size: 12px;
+    border: 2px solid rgb(221, 214, 255);
+    background-image: linear-gradient(to right, rgb(245, 243, 255) 0%, rgb(250, 245, 255) 100%);
+}
+
+.faq-title span::before{
+    content: " ";
+    position: absolute;
+    width: 64px;
+    height: 2px;
+    top: 50%;
+    left: -75px;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgb(142, 81, 255) 50%, rgb(127, 34, 254) 100%);
+}
+
+.faq-title span::after{
+    content: " ";
+    position: absolute;
+    width: 64px;
+    height: 2px;
+    top: 50%;
+    right: -75px;
+    background: linear-gradient(to left, rgba(0, 0, 0, 0) 0%, rgb(173, 70, 255) 50%, rgb(127, 34, 254) 100%);
+}
+
+.faq-title h2{   
+    width: fit-content;
+    text-align: center;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 48px;
+    background: linear-gradient(to right, rgb(127, 34, 254) 0%, rgb(112, 8, 231) 50%, rgb(152, 16, 250) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.faq-accordion{
+    max-width:960px;
+}
+
+.accordion-item{
+    box-shadow: 0 8px 24px rgba(15,23,42,.08);
+}
+
+.accordion-button{
+    padding: 0 32px;
+}
+
+.faq-accordion .accordion-button:not(.collapsed){
+    background:white;  
+    color: var(--fourth-color);  
+}
+
+.faq-accordion .accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-body{
+    padding: 0 32px;
+    line-height:26px;
+}
+    
+/* End FAQ Section */
 
 
 
@@ -765,11 +1163,44 @@ nav li:hover .nav-btn-effect::before{
 
     /* Start Featured Properties Section */
     
-   .title h2{
+    .title h2{
     font-size: 30px;
     font-weight: 36px;
-   }
+    }
     
     /* End Featured Properties Section */
+
+    /* Start Services Section */
+ 
+    .service-img {
+        height: 300px;
+    }
+
+    /* End Services Section */
+
+    /* Start Testimonials Section */
+
+    .testimonial-nav-btn {
+        display: none !important;
+    }
+
+    .testimonials-title h2{
+    font-size: 30px;
+    font-weight: 36px;
+    }
+
+    /* End Testimonials Section */
+
+    /* Start FAQ Section */
+
+    .faq-title h2{
+    font-size: 30px;
+    font-weight: 36px;
+    }
+    .faq-accordion{
+        width: 100%;
+    }
+    
+    /* End FAQ Section */
 
 }
